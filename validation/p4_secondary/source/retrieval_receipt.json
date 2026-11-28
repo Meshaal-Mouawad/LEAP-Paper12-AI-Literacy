@@ -1,0 +1,34 @@
+[
+  {
+    "name": "haiid_dataset.csv",
+    "url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/haiid_dataset.csv",
+    "resolved_url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/haiid_dataset.csv",
+    "bytes": 8809840,
+    "sha256": "be9223b6bf34f996cdace9b1c0d43876df0e480bcb9322e6a7f774de0f2f0eed",
+    "downloaded": true
+  },
+  {
+    "name": "haiid_dataset_description.csv",
+    "url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/haiid_dataset_description.csv",
+    "resolved_url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/haiid_dataset_description.csv",
+    "bytes": 2554,
+    "sha256": "2d5fe97cf0af1ae67bff402eae073f6bc1a92442a648af73d8470ef8c691560d",
+    "downloaded": true
+  },
+  {
+    "name": "README.md",
+    "url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/README.md",
+    "resolved_url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/README.md",
+    "bytes": 5278,
+    "sha256": "0054da41ec653b48dec60e9ab578983773b6801516a916df4bfb9765f0d1f134",
+    "downloaded": true
+  },
+  {
+    "name": "LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/LICENSE.txt",
+    "resolved_url": "https://raw.githubusercontent.com/kailas-v/human-ai-interactions/main/LICENSE.txt",
+    "bytes": 1074,
+    "sha256": "f86793c181bd3a5cd242a67d65d84c4794116d4cc94daf8668df2dfa3b3a7718",
+    "downloaded": true
+  }
+]

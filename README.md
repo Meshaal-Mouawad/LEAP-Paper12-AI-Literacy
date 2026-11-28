@@ -1,0 +1,13 @@
+# Assessing AI Literacy in Managerial Decision-Making: Linking Actions and Reasons to Evidence
+
+LEAP Paper 12 replication code, prepared from manuscript v1.9. Author: Meshaal Obaid Mouawad, Mississippi State University. ORCID: https://orcid.org/0000-0002-1152-8324.
+
+This code-only repository candidate preserves the original analysis and verification scripts. The corresponding data archive is the single Paper 12 Harvard Dataverse deposit once registered; download and extract that archive separately. The original HAIID dataset remains at https://github.com/kailas-v/human-ai-interactions, with its source license preserved. No DOI or live repository is claimed in this preparation copy.
+
+## Run against the deposited data
+
+`python verify_deposit.py --data-dir /path/to/extracted/Paper12_Research_Data_v1.0`
+
+This verifies the archived files and derives the recorded summaries without editing data or assigning new ratings. For the original computation, run `python restore_upstream.py --data-dir /path/to/extracted/Paper12_Research_Data_v1.0 --out paper12_working`, then follow the data archive's README. Original scripts use paths relative to their preserved evidence tree; execute write-producing scripts only in the reconstructed working copy. Install `requirements.txt` for the secondary analysis, schema checks and plotting. No original raw CSV is included in this code-only archive.
+
+Use a single versioned GitHub release and archive it using GitHub–Zenodo integration when submitting to Data & Policy. Cite both the data and version-specific code DOI after they exist. Preserve upstream MIT attribution; apply the author's chosen licensing terms to original code at publication. Do not substitute the HAIID repository for the Paper 12 code deposit.

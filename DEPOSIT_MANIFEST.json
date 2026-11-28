@@ -1,0 +1,98 @@
+{
+  "ORIGINAL_PAYLOAD_MANIFEST.json": {
+    "sha256": "a970228344522e4ab1ebcea1ab94cb7a73f28347c33aae93cd00c1225627f7ba",
+    "bytes": 29380
+  },
+  "README.md": {
+    "sha256": "2fa2b6fa23529aefa3057230bd51c58b9a918c6029e647367a4b91fb90f13f8a",
+    "bytes": 1762
+  },
+  "create_figures.py": {
+    "sha256": "9ff4dd4db06d16579477b2ecd5b0b667fae3c3cd807051388d93913ae4d0e96e",
+    "bytes": 7611
+  },
+  "make_figure_inputs.py": {
+    "sha256": "ce33f63abc303cfe6860b9969eddd53a28e1b63a91091b1b3c7fd16b23da774e",
+    "bytes": 1039
+  },
+  "requirements.txt": {
+    "sha256": "b6424e6e652c6e8ed489919198689582c53d39de53b4c48ef1a862cd040f07fd",
+    "bytes": 35
+  },
+  "restore_upstream.py": {
+    "sha256": "ea48c39db95905e24abd752821e14aac81a8f09762befc7cf5ea0c55386fbe6c",
+    "bytes": 1239
+  },
+  "validation/p4_benchmark/compare_ai_run.py": {
+    "sha256": "4bbd393dd9ecda069d724b510d836d31945b3d58ae37ab849610f4129023b1e2",
+    "bytes": 6884
+  },
+  "validation/p4_benchmark/compare_ai_run_reviewer_v1_1.py": {
+    "sha256": "772a7396e6f5fab69037bca209eeba477abf677b992bddc88c9c817d3c246bb5",
+    "bytes": 7016
+  },
+  "validation/p4_benchmark/design/evaluate_factual_gates.py": {
+    "sha256": "8ed1da55f7d2f9773ef52f185a7bea65e5e1cafd48d344245ed62944738b3430",
+    "bytes": 3834
+  },
+  "validation/p4_benchmark/run_factual_calculation.py": {
+    "sha256": "cb3202d72a66529a93169e092662accefc76dba8440854edf95e299f1bacb046",
+    "bytes": 2641
+  },
+  "validation/p4_benchmark/run_factual_calculation_reviewer_v1_1.py": {
+    "sha256": "175036560fe016d2e7e64dd1e837d716e9091fd960ad0fe2c7a42d2032c528da",
+    "bytes": 2781
+  },
+  "validation/p4_benchmark/verify_benchmark_v1_1.py": {
+    "sha256": "33cade8cf2672c2f75a6852347e9923ef09b5ee52a157b6c02893599aad0e32a",
+    "bytes": 2122
+  },
+  "validation/p4_secondary/run_analysis.py": {
+    "sha256": "973a6742de1eff55017fc1ce23273910b96937b92a567ab11f5d6d3e450d48f4",
+    "bytes": 27599
+  },
+  "validation/p4_secondary/source/LICENSE.txt": {
+    "sha256": "f86793c181bd3a5cd242a67d65d84c4794116d4cc94daf8668df2dfa3b3a7718",
+    "bytes": 1074
+  },
+  "validation/p4_secondary/source/README.md": {
+    "sha256": "0054da41ec653b48dec60e9ab578983773b6801516a916df4bfb9765f0d1f134",
+    "bytes": 5278
+  },
+  "validation/p4_secondary/source/haiid.py": {
+    "sha256": "0d21c62ece129e9982816579a9ce182a4f5b9f954a5fb39fcb0ec43e4cc830ad",
+    "bytes": 3345
+  },
+  "validation/p4_secondary/source/retrieval_receipt.json": {
+    "sha256": "83e1cfbfef1a7af00b9769134e4fed7f46c5e3d03ad25976b3d3c44af66b6f30",
+    "bytes": 1516
+  },
+  "validation/p4_secondary/verification/compare_recount.py": {
+    "sha256": "40358e002ef6717fcb13658e7491c27e2af2c85dc3d252e9ddd0cae7be69e338",
+    "bytes": 22689
+  },
+  "validation/p4_secondary/verification/independent_recount.py": {
+    "sha256": "8bd590f73e9313a7aee3a7a94e8c5bc056d2bcb4693cc39d80f08a02d3e4e767",
+    "bytes": 9309
+  },
+  "validation/p6_rater_review/returned_original/coordinator/compare.py": {
+    "sha256": "216e0b46e017942a84a80672128b8442d925d72bdd443a08e5ebd1b317b47a41",
+    "bytes": 2758
+  },
+  "validation/p6_rater_review/returned_original/coordinator/rater_c_extension/validate_ratings_ABC.py": {
+    "sha256": "4b2515ce5afaaf714e4da90421fa67b094b9a2fa499de0e731e775b8c5e90743",
+    "bytes": 7395
+  },
+  "validation/p6_rater_review/returned_original/coordinator/rater_d_extension/validate_ratings_ABD.py": {
+    "sha256": "67cd764655b611e3bcba7fd5ef7ce562edb8349e5acba68e20433656d684ad8d",
+    "bytes": 7395
+  },
+  "validation/rater_interface/validate_ratings.py": {
+    "sha256": "6239ec5751955b0195805e92a36e47e5ba9151d6b0e01d2e62782cd5dd7042fe",
+    "bytes": 7373
+  },
+  "verify_deposit.py": {
+    "sha256": "a088fa188a9995df18b4e1c89dc229c98502f316fc722c4a2a64a1c749e1976e",
+    "bytes": 3495
+  }
+}
