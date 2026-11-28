@@ -2,7 +2,7 @@
 
 LEAP Paper 12 replication code, prepared from manuscript v1.9. Author: Meshaal Obaid Mouawad, Mississippi State University. ORCID: https://orcid.org/0000-0002-1152-8324.
 
-This code-only repository candidate preserves the original analysis and verification scripts. The corresponding data archive is the single Paper 12 Harvard Dataverse deposit once registered; download and extract that archive separately. The original HAIID dataset remains at https://github.com/kailas-v/human-ai-interactions, with its source license preserved. No DOI or live repository is claimed in this preparation copy.
+This public code repository preserves the original analysis and verification scripts. The companion Paper 12 research dataset is registered at Harvard Dataverse: https://doi.org/10.7910/DVN/VREIFC. Download and extract that archive when accessible. The original HAIID dataset remains at https://github.com/kailas-v/human-ai-interactions, with its source license preserved. The initial code snapshot is commit 32557596c130f5cf9f78aadc14b8fedf260d70ac.
 
 ## Run against the deposited data
 
